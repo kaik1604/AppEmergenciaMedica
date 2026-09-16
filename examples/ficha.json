@@ -1,0 +1,11 @@
+{
+  "nome": "Pessoa Exemplo",
+  "tipoSanguineo": "NAO_INFORMADO",
+  "alergias": [],
+  "doencas": [],
+  "medicamentos": [],
+  "observacoes": "Registro fictício para demonstração do projeto.",
+  "contatos": [
+    {"nome": "Contato Exemplo", "telefone": "+55 (11) 90000-0000"}
+  ]
+}

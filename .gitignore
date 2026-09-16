@@ -1,0 +1,9 @@
+/target/
+/data/
+/production/
+*.class
+.idea/
+*.iml
+.vscode/
+.env
+*.log
